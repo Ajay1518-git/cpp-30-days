@@ -2,20 +2,20 @@
 #include <string>
 using namespace std;
 
-int main () 
-{
-    int a;
-    int b;
-    int sum;
+int main() {
+    int age;
+    string name;
+    float marks;
 
-    cout << "Enter first number: ";
-    cin >> a;
-    cout << "Enter second number: ";
-    cin >> b;
-    sum = a + b;
+    cout << "Enter your name: ";
+    getline(cin, name);
+    cout << "Enter your age: ";
+    cin >> age;
+    cout << "Enter your marks: ";
+    cin >> marks;
 
-
-    cout << "Sum = " << sum << endl;
-
+    cout << "Name: " << name << endl;
+    cout << "Age: " << age << endl;
+    cout << "Marks: " << marks << endl;
     return 0;
 }
