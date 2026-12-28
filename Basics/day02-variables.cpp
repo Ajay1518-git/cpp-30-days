@@ -6,7 +6,7 @@ int main() {
     int age;
 
     cout << "Enter your name: ";
-    cin >> name;
+    getline(cin, name);
 
     cout << "Enter your age: ";
     cin >> age;
