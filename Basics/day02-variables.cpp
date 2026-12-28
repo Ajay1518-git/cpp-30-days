@@ -2,9 +2,17 @@
 using namespace std;
 
 int main() {
-    const int daysinweek = 7;
+    string name;
+    int age;
 
-    daysinweek = 8;
-    cout << "Days in a week: " << daysinweek << endl;
+    cout << "Enter your name: ";
+    cin >> name;
+
+    cout << "Enter your age: ";
+    cin >> age;
+
+    cout << "Your name is: " << name << endl; 
+    cout << "Your age is: " << age << endl;
+
     return 0;
 }
