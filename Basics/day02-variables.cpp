@@ -2,19 +2,20 @@
 #include <string>
 using namespace std;
 
-int main() {
-    int age;
-    string name;
-    
-    cout << "Enter your age:";
-    cin >> age;
+int main () 
+{
+    int a;
+    int b;
+    int sum;
 
-    cin.ignore();
-    cout << "Enter your name: ";
-    getline(cin, name);
+    cout << "Enter first number: ";
+    cin >> a;
+    cout << "Enter second number: ";
+    cin >> b;
+    sum = a + b;
 
-    cout << "Your name is: " << name << endl;
-    cout << "Your age is: " << age << endl;
+
+    cout << "Sum = " << sum << endl;
 
     return 0;
 }
