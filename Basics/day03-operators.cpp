@@ -9,6 +9,7 @@ int main() {
     cout << "a - b = " << a - b << endl;
     cout << "a * b = " << a * b << endl;
     cout << "a / b = " << a / b << endl;
+    cout << 17.0 / 3 << endl; 
     cout << "a % b = " << a % b << endl;
     
     return 0;
