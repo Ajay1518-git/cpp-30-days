@@ -24,7 +24,12 @@ int main() {
         cout << "The product is: " << num1 * num2 << endl;
         break;
         case 4:
-        cout << "The quotient is: " << num1 / num2 << endl;
+        if (num2 != 0) {
+            cout << "The quotient is: " << num1 / num2 << endl;
+        }
+        else {
+            cout << "Error! Division by zero not allowed. " << endl;
+        }
         break;
         default:
         cout << "Invalid choice! " << endl;
