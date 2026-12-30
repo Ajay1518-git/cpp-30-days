@@ -4,8 +4,7 @@ using namespace std;
 int main() {
 
     int marks;
-    int Grade;
-    cout << "Enter your marks : ";
+        cout << "Enter your marks : ";
     cin >> marks;
 
     if (marks >= 90) {
