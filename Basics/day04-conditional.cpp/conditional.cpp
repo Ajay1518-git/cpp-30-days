@@ -6,14 +6,11 @@ int main() {
     cout << "Enter a number: ";
     cin >> number;
 
-    if (number > 0) {
-        cout << "The number is positive." << endl;
-    }
-    else if (number < 0) {
-        cout << "The number is negative." << endl;
+    if (number % 2 == 0) {
+        cout << "The number is even number." << endl;
     }
     else {
-        cout << "The number is zero." << endl;
+        cout << "The number is odd number." << endl;
     }
     return 0;
 }
