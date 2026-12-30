@@ -3,25 +3,23 @@
 using namespace std;
 
 int main() {
-
     int age;
-    bool hasLicense;
+    int marks;
     cout << "Enter your age: ";
     cin >> age;
-    cout << "Do you have a driving license? (1 for Yes, 0 for No): ";
-    cin >> hasLicense;
+    cout << "Enter your marks: ";
+    cin >> marks;
 
-    if(age >= 18) {
-        if(hasLicense == true) {
-            cout << "You can drive." << endl;
+    if(age >=18) {
+        if (marks >= 60) {
+            cout << "You have passed the exam. " << endl;
         }
-            else {
-            cout << "You will need license to drive. " << endl;
+        else {
+            cout << "You have not passed in the exam." << endl;
         }
     }
-        else {
-            cout << "You are not eligible to drive." << endl;
-        }
-    
+    else {
+        cout << "You are not eligible for the exam." << endl;
+    }
     return 0;
 }
