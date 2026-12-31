@@ -2,15 +2,25 @@
 using namespace std;
 
 int main() {
-    int number;
-    cout << "Enter a number: ";
-    cin >> number;
+    int a;
+    int b;
+    int c;
 
-    if (number % 2 == 0) {
-        cout << "The number is even number." << endl;
+    cout << "Enter the first number:";
+    cin >> a;
+    cout << "Enter the second number:";
+    cin >> b;
+    cout << "Enter the third number:";
+    cin >> c;
+
+    if (a >= b && a >= c) {
+        cout << "The largest number is:" << a << endl;
+    }
+    else if(b >= a && b >= c) {
+        cout << "The largest number is:" << b << endl;
     }
     else {
-        cout << "The number is odd number." << endl;
+        cout << "The largest number is:" << c << endl;
     }
     return 0;
 }
