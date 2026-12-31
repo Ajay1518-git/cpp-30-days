@@ -2,14 +2,17 @@
 using namespace std;
 
 int main() {
-    int n;
-    cout << "Enter a number: ";
-    cin >> n;
+     int n;
+     int sum = 0;
+     cout << "Enter a number: ";
+     cin >> n;
 
-    cout << "Multiplication of table of " << n << " is:" << endl;
+     for(int i = 1; i <= n; i++) {
+        sum += i;
+        cout << i << " "<< endl;
 
-    for (int i =1; i <= 10; i++){
-        cout << n << " x " << i << " = " << n * i << endl;
-    }
-    return 0;
+     }
+
+        cout << "Sum of first " << n << " natural numbers is: " << sum << endl;
+     return 0;
 }
