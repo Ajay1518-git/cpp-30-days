@@ -3,16 +3,14 @@ using namespace std;
 
 int main() {
      int n;
-     int sum = 0;
+     int fact = 1;
      cout << "Enter a number: ";
      cin >> n;
 
-     for(int i = 1; i <= n; i++) {
-        sum += i;
-        cout << i << " "<< endl;
-
+     for (int i = 1; i <= n; i++) {
+        fact *= i;
      }
-
-        cout << "Sum of first " << n << " natural numbers is: " << sum << endl;
-     return 0;
-}
+     cout << "Factorial of " << n << " is: " << fact << endl;
+        return 0;
+    }
+     
