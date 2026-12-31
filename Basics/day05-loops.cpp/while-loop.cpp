@@ -4,14 +4,17 @@ using namespace std;
 int main() {
 
     int n;
-    int prod = 1;
+    int count = 0;
+
     cout << "Enter a number: ";
     cin >> n;
 
-    int i = 1;
-    while (i <= 10) {
-        cout << n << " x " << i << " = " << n * i << endl;
-        i++;
+    while (n > 0) {
+        n = n / 10;
+        count++;
     }
+
+    cout << "Number of digits: " << count << endl;
+
     return 0;
 }
