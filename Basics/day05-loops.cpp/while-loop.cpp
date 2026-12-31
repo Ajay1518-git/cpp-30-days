@@ -4,15 +4,14 @@ using namespace std;
 int main() {
 
     int n;
-    int sum = 0;
+    int prod = 1;
     cout << "Enter a number: ";
     cin >> n;
 
     int i = 1;
-    while (i <= n) {
-        sum+= i;
+    while (i <= 10) {
+        cout << n << " x " << i << " = " << n * i << endl;
         i++;
     }
-    cout << "Sum of numbers from 1 to " << n << " is: " << sum << endl;
     return 0;
 }
