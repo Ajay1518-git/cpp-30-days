@@ -2,14 +2,17 @@
 using namespace std;
 
 int main() {
-    
-    int i = 10;
 
-    while (i >= 0){
-        cout << i << endl;
-        i--;
+    int n;
+    int sum = 0;
+    cout << "Enter a number: ";
+    cin >> n;
+
+    int i = 1;
+    while (i <= n) {
+        sum+= i;
+        i++;
     }
+    cout << "Sum of numbers from 1 to " << n << " is: " << sum << endl;
     return 0;
 }
-
-    
