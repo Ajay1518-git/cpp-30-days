@@ -2,11 +2,14 @@
 using namespace std;
 
 int main() {
-    
-    for(int i = 0; i <= 20 ; i++){
-        if (i % 2 == 0){
-            cout << i << endl;
-        }
+    int n;
+    cout << "Enter a number: ";
+    cin >> n;
+
+    cout << "Multiplication of table of " << n << " is:" << endl;
+
+    for (int i =1; i <= 10; i++){
+        cout << n << " x " << i << " = " << n * i << endl;
     }
     return 0;
 }
