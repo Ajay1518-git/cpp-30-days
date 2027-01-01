@@ -2,13 +2,12 @@
 using namespace std;
 
 int main() {
-
-    int i = 1;
+    int i = 5;
 
     do {
         cout << i << endl;
-        i++;
-    } while (i <= 5);
+        i--;
 
-    return 0;
+    }
+    while (i > 0);
 }
