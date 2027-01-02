@@ -2,19 +2,26 @@
 using namespace std;
 
 class BankAccount {
-    public:
+    private:
     int balance;
+public:
+void setBalance(int amount) {
+    balance = amount;
+}
+void showBalance() {
+    cout << "Balance: " << balance << endl; 
+}
+
 };
 
 int main() {
     BankAccount account1;
     BankAccount account2;
+    account1.setBalance(1000);
+    account2.setBalance(2000);
+    account1.showBalance();
+    account2.showBlance();
 
-    account1.balance = 5000;
-    account2.balance = 2400;
-
-    cout << "Account 1 balance: " << account1.balance << endl;
-    cout << "Account 2 balance: " << account2.balance << endl;
-    
     return 0;
 }
+
