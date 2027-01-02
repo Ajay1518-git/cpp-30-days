@@ -12,8 +12,15 @@ int main() {
 
         cin >> operation >> amount;
 
-        cout << "Operation: " << operation << endl;
-        cout << "Amount: " << amount << endl;
+        if(operation == 'D') {
+            cout << "Deposited amount: " << amount << endl;
+        } 
+        else if(operation == 'W') {
+            cout << "Withdrawn amount: " << amount << endl;
+        }
+        else {
+            cout << "No transaction performed" << endl;
+        }
     }
         return 0;
 }
