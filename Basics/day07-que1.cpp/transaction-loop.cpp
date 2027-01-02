@@ -8,10 +8,13 @@ int main() {
 
     for(int i = 1; i <= n; i++) {
         int amount;
-        cout << "Enter transaction amount: ";
-        cin >> amount;
+        char operation;
 
-        cout << "Transaction " << i << ": " << amount << endl; 
+        cin >> operation >> amount;
+
+        cout << "Operation: " << operation << endl;
+        cout << "Amount: " << amount << endl;
     }
-    return 0;
+        return 0;
 }
+        
